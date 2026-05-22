@@ -1,0 +1,17 @@
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\App.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\manager\ContactDataManager.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\manager\UserDataManager.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\model\AddressEntry.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\model\EmailEntry.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\model\NameEntry.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\model\PhoneEntry.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\model\TitleEntry.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\util\CsvLoader.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\AddressTabPanel.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\CVPreviewPanel.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\EmailTabPanel.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\EntryRowPanel.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\MainViewer.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\NameTabPanel.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\PhoneTabPanel.java
+C:\Users\Inga\Documents\UniGit\CV_Builder\cvbuilder\src\main\java\cvbuilder\view\TitleTabPanel.java
